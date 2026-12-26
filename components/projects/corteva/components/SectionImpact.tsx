@@ -141,10 +141,10 @@ export default function SectionImpact() {
           </Link>
 
           <Link
-            href="/projects/ems"
+            href="/projects/palung"
             className="group inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-[var(--cs-color-accent)] transition-colors hover:opacity-80"
           >
-            <span>Next Project: EMS (Industrial IoT)</span>
+            <span>Next Project: Palung (ROV Simulator)</span>
             <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
           </Link>
         </div>

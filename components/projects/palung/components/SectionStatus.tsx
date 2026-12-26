@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Prose, Section } from "./shared";
 
 const email = "armansyahhakim263@gmail.com";
@@ -43,6 +44,24 @@ export default function SectionStatus() {
         >
           WhatsApp ↗
         </a>
+      </div>
+
+      {/* Next / Previous Project Footer Bar */}
+      <div className="mt-16 flex flex-wrap items-center justify-between gap-6 border-t border-[var(--cs-color-border)] pt-8">
+        <Link
+          href="/projects/corteva"
+          className="font-mono text-xs uppercase tracking-wider text-[var(--cs-color-text-secondary)] transition-colors hover:text-[var(--cs-color-text-primary)]"
+        >
+          ← Previous Project: Corteva (Experiential Systems)
+        </Link>
+
+        <Link
+          href="/projects/ems"
+          className="group inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-[var(--cs-color-accent)] transition-colors hover:opacity-80"
+        >
+          <span>Next Project: EMS (Industrial IoT)</span>
+          <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+        </Link>
       </div>
     </Section>
   );
