@@ -9,7 +9,8 @@ const lines = [
   "solutions.",
 ];
 
-const cvUrl = "/Armansyah-Hakim-Resume.pdf";
+const cvUrl =
+  "https://drive.google.com/file/d/1A2JBjvZgYF-SeZz3cjxUOQJsOO2cNVGd/view?usp=sharing";
 
 export function Hero() {
   return (

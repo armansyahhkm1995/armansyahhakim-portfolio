@@ -11,7 +11,8 @@ const navLinks = [
   { href: "/#contact", label: "Contact" },
 ];
 
-const cvUrl = "/Armansyah-Hakim-Resume.pdf";
+const cvUrl =
+  "https://drive.google.com/file/d/1A2JBjvZgYF-SeZz3cjxUOQJsOO2cNVGd/view?usp=sharing";
 
 export function HeaderNav() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);

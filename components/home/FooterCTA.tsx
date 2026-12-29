@@ -1,6 +1,7 @@
 "use client";
 
-const cvUrl = "/Armansyah-Hakim-Resume.pdf";
+const cvUrl =
+  "https://drive.google.com/file/d/1A2JBjvZgYF-SeZz3cjxUOQJsOO2cNVGd/view?usp=sharing";
 const email = "armansyahhakim263@gmail.com";
 const linkedinUrl = "https://www.linkedin.com/in/armansyah-hakim-7422bab5/";
 const whatsappUrl =
