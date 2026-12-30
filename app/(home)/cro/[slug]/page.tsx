@@ -105,7 +105,7 @@ export default async function CroProjectDetailPage({ params }: PageProps) {
                   Scope
                 </span>
                 <p className="mt-1 text-sm font-medium text-foreground">
-                  CRO, UX, SEO, GEO &amp; Responsive Redesign
+                  CRO, UX &amp; Responsive Redesign
                 </p>
               </div>
               <div>
@@ -168,14 +168,11 @@ export default async function CroProjectDetailPage({ params }: PageProps) {
           {/* Structured Summary Table (Before vs After Rationale) */}
           <section aria-labelledby="rationale-heading" className="mb-12">
             <div className="mb-8">
-              <span className="font-mono text-[0.7rem] tracking-[0.28em] text-muted-foreground uppercase">
-                Decision Ledger
-              </span>
               <h2
                 id="rationale-heading"
-                className="font-display mt-2 text-3xl sm:text-4xl"
+                className="font-display text-3xl sm:text-4xl"
               >
-                Summary of CRO &amp; UX Fixes
+                Summary of Changes
               </h2>
             </div>
 
@@ -191,7 +188,7 @@ export default async function CroProjectDetailPage({ params }: PageProps) {
                   <div className="mt-4 space-y-3 text-sm">
                     <div>
                       <span className="font-mono text-[0.68rem] font-semibold tracking-[0.16em] text-red-700 uppercase">
-                        Before (Friction)
+                        Before
                       </span>
                       <p className="mt-1 text-muted-foreground">
                         {fix.beforeIssue}
@@ -199,13 +196,13 @@ export default async function CroProjectDetailPage({ params }: PageProps) {
                     </div>
                     <div>
                       <span className="font-mono text-[0.68rem] font-semibold tracking-[0.16em] text-emerald-800 uppercase">
-                        After (Fix)
+                        After
                       </span>
                       <p className="mt-1 text-foreground">{fix.afterSolution}</p>
                     </div>
                     <div className="border-t border-border pt-3">
                       <span className="font-mono text-[0.68rem] tracking-[0.16em] text-muted-foreground uppercase">
-                        CRO Rationale
+                        Why
                       </span>
                       <p className="mt-1 text-muted-foreground">
                         {fix.rationale}

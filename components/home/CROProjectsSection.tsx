@@ -52,9 +52,8 @@ export function CROProjectsSection() {
               CRO &amp; UX Teardowns
             </h2>
             <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Side-by-side conversion audits and redesign prototypes showing how
-              fixing UX friction, funnel leaks, and proof architecture turns
-              brochure sites into lead-ready systems.
+              Before-and-after redesigns focused on fixing usability issues and
+              making it easier for visitors to get in touch.
             </p>
           </div>
 

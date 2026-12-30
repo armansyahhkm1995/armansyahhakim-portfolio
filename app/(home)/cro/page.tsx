@@ -9,14 +9,14 @@ import { croProjects } from "@/content/cro";
 export const metadata: Metadata = {
   title: "CRO Projects & UX Teardowns",
   description:
-    "Before-and-after Conversion Rate Optimization (CRO), UX, SEO, and GEO teardowns by Armansyah Hakim.",
+    "Before-and-after website redesigns focused on UX and conversion improvements by Armansyah Hakim.",
   alternates: {
     canonical: "/cro",
   },
   openGraph: {
     title: "CRO Projects & UX Teardowns — Armansyah Hakim",
     description:
-      "Side-by-side conversion audits and redesign prototypes showing how fixing UX friction turns brochure sites into lead-ready systems.",
+      "Before-and-after website redesigns focused on fixing usability issues and improving inquiries.",
     type: "website",
   },
 };
@@ -58,9 +58,8 @@ export default function CroProjectsPage() {
               CRO Projects
             </h1>
             <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Annotated Before-vs-After conversion audits and redesign
-              prototypes, documenting every UX friction point and the business
-              rationale behind each fix.
+              Before-and-after website redesigns showing the main usability
+              issues found and how they were fixed.
             </p>
           </div>
 
